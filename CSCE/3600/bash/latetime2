@@ -1,0 +1,13 @@
+#!/bin/bash
+
+# Group:    21
+# Author:   Noel Behailu
+# Author:   Juan Hernandez 
+# Author:   Erika Gutierrez 
+# Author:   Ryan Porterfield
+
+TIME=$( date "+%H:%M:%S")
+sleep 5
+echo "$TIME"
+
+exit 0

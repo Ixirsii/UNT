@@ -1,0 +1,7 @@
+# Ignore build files
+bin/
+scheduler
+
+# Compressed files
+*.tar*
+*.zip

@@ -1,0 +1,5 @@
+Deadline Thursday Dec 8, at noon. Note that as usual, this is a team assignment.
+
+Implement a Swift or Scala version of the PageRank algorithm described at https://en.wikipedia.org/wiki/PageRank.
+
+You will need to test your program for correctness with the graph shown in the Wikipedia picture.

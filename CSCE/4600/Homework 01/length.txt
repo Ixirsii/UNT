@@ -1,0 +1,4 @@
+Clock = 1 / 6E9 = 1.67E-10s
+C*0.86 = 2.57E8m/s
+d (round trip) = 1.67E-10s * 2.57E8m/s = 0.0429m
+d = d (round trip) / 2 = 0.02145m = 2.145cm

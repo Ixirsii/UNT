@@ -1,0 +1,17 @@
+1)
+let N be the # of processes
+let i be the current process ID
+
+level[N] = {0}
+last_to_enter[N - 1] = {0}
+for l = 0; l < N−1; ++l
+    level[i] = l
+    last_to_enter[l] = i
+    while last_to_enter[l] = i and there exists k != i, such that level[k] >= l
+        wait
+
+
+2)
+a.  S(p1, p2, p3, P(p3, p4), p5, P(p6, p7), p8, p9)
+b.  The system is Mutually non-interfering
+

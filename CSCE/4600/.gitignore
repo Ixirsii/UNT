@@ -1,0 +1,3 @@
+# Ignore tar and zip files
+*.zip
+*.tar.*

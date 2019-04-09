@@ -1,0 +1,5 @@
+(defun acceptable (item funs)
+  (if (null funs) t)
+  (let ((flag t))
+    (dolist (fun funs flag)
+      (if (null (funcall fun item)) (setf flag nil)))))

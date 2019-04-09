@@ -1,0 +1,6 @@
+# Doxygen html files
+*/index.html
+
+# Zipped/compressed files
+*.tar.gz
+*.zip

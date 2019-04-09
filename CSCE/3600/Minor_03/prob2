@@ -1,0 +1,14 @@
+#!/bin/bash
+
+# Group:    21
+# Author:   Juan Hernandez 
+# Author:   Erika Gutierrez 
+# Author:   Ryan Porterfield
+
+echo "Counting Files..."
+
+echo -n "Number of Files in Current Directory:" 
+
+ls -1 | wc -l
+
+# EOF

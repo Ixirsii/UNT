@@ -1,0 +1,416 @@
+{
+	"auto_complete":
+	{
+		"selected_items":
+		[
+			[
+				"ver",
+				"verbose"
+			],
+			[
+				"BLA",
+				"BLACKLIST_LEN"
+			],
+			[
+				"end",
+				"end_time"
+			],
+			[
+				"start",
+				"start_time"
+			],
+			[
+				"parse",
+				"parse_time"
+			],
+			[
+				"EXIT",
+				"EXIT_FAILURE"
+			],
+			[
+				"v",
+				"verbose"
+			],
+			[
+				"CA",
+				"CACHE_SIZE"
+			],
+			[
+				"socket",
+				"socketfd"
+			],
+			[
+				"sok",
+				"socket"
+			],
+			[
+				"serv",
+				"serv_addr"
+			],
+			[
+				"bu",
+				"BUFFER_LEN"
+			],
+			[
+				"get",
+				"get_input"
+			],
+			[
+				"host",
+				"hostname"
+			],
+			[
+				"buffer",
+				"buffer_len"
+			],
+			[
+				"sock",
+				"sockfd"
+			],
+			[
+				"conne",
+				"connect_to_host"
+			],
+			[
+				"clien",
+				"client_message"
+			],
+			[
+				"sockad",
+				"sockaddr_in"
+			]
+		]
+	},
+	"buffers":
+	[
+		{
+			"file": "Proxy Server/src/server/server.c",
+			"settings":
+			{
+				"buffer_size": 8264,
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "Proxy Server/src/server/main.c",
+			"settings":
+			{
+				"buffer_size": 12226,
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "Proxy Server/src/client/client.c",
+			"settings":
+			{
+				"buffer_size": 5695,
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "Proxy Server/blacklist.txt",
+			"settings":
+			{
+				"buffer_size": 94,
+				"line_ending": "Windows"
+			}
+		}
+	],
+	"build_system": "",
+	"build_system_choices":
+	[
+	],
+	"build_varint": "",
+	"command_palette":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"console":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"distraction_free":
+	{
+		"menu_visible": true,
+		"show_minimap": false,
+		"show_open_files": false,
+		"show_tabs": false,
+		"side_bar_visible": false,
+		"status_bar_visible": false
+	},
+	"expanded_folders":
+	[
+		"/C/Users/Ryan/Projects/CSCE_3530/Proxy Server",
+		"/C/Users/Ryan/Projects/CSCE_3530/Proxy Server/src",
+		"/C/Users/Ryan/Projects/CSCE_3530/Proxy Server/src/client",
+		"/C/Users/Ryan/Projects/CSCE_3530/Proxy Server/src/server"
+	],
+	"file_history":
+	[
+		"/C/Users/Ryan/Projects/CSCE_3530/Proxy Server/Makefile",
+		"/C/Users/Ryan/Projects/CSCE_3530/Proxy Server/src/server/server.h",
+		"/C/Users/Ryan/Projects/CSCE_3530/Proxy Server/blacklist.txt",
+		"/C/Users/Ryan/Projects/CSCE_3530/Proxy Server/src/client/client.c",
+		"/C/Users/Ryan/Projects/CSCE_3530/Proxy Server/src/server/README.txt",
+		"/C/Users/Ryan/Projects/CSCE_3530/Proxy Server/src/server/proxy.c",
+		"/C/Users/Ryan/Projects/CSCE_3530/Proxy Server/src/server/main.c",
+		"/C/Users/Ryan/Projects/CSCE_3530/Proxy Server/src/server/server.c",
+		"/C/Users/Ryan/Projects/CSCE_3530/Proxy Server/src/client/main.c",
+		"/C/Users/Ryan/Projects/CSCE_3530/Proxy Server/src/client/Makefile",
+		"/C/Users/Ryan/Projects/CSCE_3530/Proxy Server/src/server/Makefile",
+		"/C/Users/Ryan/Projects/CSCE_3530/Proxy Server/client.c",
+		"/C/Users/Ryan/Projects/CSCE_3530/Proxy Server/src/main.c",
+		"/C/Users/Ryan/Projects/CSCE_3530/Proxy Server/src/server.h",
+		"/C/Users/Ryan/Projects/CSCE_3530/Proxy Server/src/proxy.c",
+		"/C/Users/Ryan/Projects/CSCE_3530/Proxy Server/src/server.c"
+	],
+	"find":
+	{
+		"height": 23.0
+	},
+	"find_in_files":
+	{
+		"height": 0.0,
+		"where_history":
+		[
+		]
+	},
+	"find_state":
+	{
+		"case_sensitive": false,
+		"find_history":
+		[
+			"data->verbose",
+			"client_message"
+		],
+		"highlight": true,
+		"in_selection": false,
+		"preserve_case": false,
+		"regex": false,
+		"replace_history":
+		[
+		],
+		"reverse": false,
+		"show_context": true,
+		"use_buffer2": true,
+		"whole_word": false,
+		"wrap": true
+	},
+	"groups":
+	[
+		{
+			"selected": 1,
+			"sheets":
+			[
+				{
+					"buffer": 0,
+					"file": "Proxy Server/src/server/server.c",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 8264,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								6597,
+								6597
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/C++/C++.tmLanguage",
+							"tab_size": 4,
+							"translate_tabs_to_spaces": true
+						},
+						"translation.x": 0.0,
+						"translation.y": 1675.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 3,
+					"type": "text"
+				},
+				{
+					"buffer": 1,
+					"file": "Proxy Server/src/server/main.c",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 12226,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								9157,
+								9157
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/C++/C++.tmLanguage",
+							"tab_size": 4,
+							"translate_tabs_to_spaces": true
+						},
+						"translation.x": 0.0,
+						"translation.y": 407.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 0,
+					"type": "text"
+				},
+				{
+					"buffer": 2,
+					"file": "Proxy Server/src/client/client.c",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 5695,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								2923,
+								2923
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/C++/C++.tmLanguage",
+							"tab_size": 4,
+							"translate_tabs_to_spaces": true
+						},
+						"translation.x": 0.0,
+						"translation.y": 360.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 1,
+					"type": "text"
+				},
+				{
+					"buffer": 3,
+					"file": "Proxy Server/blacklist.txt",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 94,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								94,
+								94
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/Text/Plain text.tmLanguage"
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 2,
+					"type": "text"
+				}
+			]
+		}
+	],
+	"incremental_find":
+	{
+		"height": 23.0
+	},
+	"input":
+	{
+		"height": 31.0
+	},
+	"layout":
+	{
+		"cells":
+		[
+			[
+				0,
+				0,
+				1,
+				1
+			]
+		],
+		"cols":
+		[
+			0.0,
+			1.0
+		],
+		"rows":
+		[
+			0.0,
+			1.0
+		]
+	},
+	"menu_visible": true,
+	"output.find_results":
+	{
+		"height": 0.0
+	},
+	"pinned_build_system": "",
+	"project": "csce3530.sublime-project",
+	"replace":
+	{
+		"height": 42.0
+	},
+	"save_all_on_build": true,
+	"select_file":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"select_project":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"select_symbol":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"selected_group": 0,
+	"settings":
+	{
+	},
+	"show_minimap": true,
+	"show_open_files": false,
+	"show_tabs": true,
+	"side_bar_visible": true,
+	"side_bar_width": 150.0,
+	"status_bar_visible": true,
+	"template_settings":
+	{
+	}
+}

@@ -1,0 +1,10 @@
+BUILDING:
+To build the program run `make` from this directory.
+
+RUNNING:
+To run the server run `./server` from this directory.
+To run the client run `./client <filename>` from this directory.
+
+OUTPUT:
+The TCP segments will be written to the console as well as the file
+segments.txt

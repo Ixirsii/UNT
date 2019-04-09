@@ -1,0 +1,15 @@
+System Call Semantics
+
+fork() creates a clone (child) of the process that called it (if the OS supports virtual memory) which runs in a separate thread from the parent process.
+
+exit() exits the current process from anywhere in the program. It is equivalent to calling return in the main function (in C based programs). exit() takes an integer argument which is the exit code.
+
+getpid() gets the process id of the calling process.
+
+getppid() gets the process ID of the parent of the calling process.
+
+wait() allows the calling process to wait for a state change in a child process. State changes are usually the child was paused, resumed, or stopped (terminated).
+
+kill() sends a signal to a process. The default signal sent is TERM which will terminate most processes. Processes which catch the TERM signal can be forcefully killed with the KILL signal.
+
+exec() replaces the current process with a new process. exec() takes a file name of the new process, and a list of arguments to pass to the new process.

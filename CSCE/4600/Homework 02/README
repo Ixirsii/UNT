@@ -1,0 +1,2 @@
+To compile the program for part 3, run the `make` command in this directory.
+To run the program, run `./process` in this directory

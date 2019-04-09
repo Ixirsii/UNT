@@ -1,0 +1,9 @@
+# Tar balls
+*.tar.gz
+
+# Bin folers
+*/bin/
+
+# Executables
+*/exec
+

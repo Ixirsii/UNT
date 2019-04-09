@@ -1,0 +1,143 @@
+				TCP SEGMENT:
+Source port:		17754
+Dest port:		17754
+Sequence:		-21573
+Acknowledgement:	0
+Flags:			16384
+Recv window:		0
+Checksum:		-5189
+Urgent data:		0
+Options:		0
+
+				TCP SEGMENT:
+Source port:		17754
+Dest port:		17754
+Sequence:		0
+Acknowledgement:	-21573
+Flags:			18432
+Recv window:		0
+Checksum:		-7237
+Urgent data:		0
+Options:		0
+
+				TCP SEGMENT:
+Source port:		17754
+Dest port:		17754
+Sequence:		-21572
+Acknowledgement:	0
+Flags:			2048
+Recv window:		0
+Checksum:		-23620
+Urgent data:		0
+Options:		0
+
+				TCP SEGMENT:
+Source port:		17754
+Dest port:		17754
+Sequence:		9451
+Acknowledgement:	0
+Flags:			-32768
+Recv window:		0
+Checksum:		-23317
+Urgent data:		0
+Options:		0
+
+				TCP SEGMENT:
+Source port:		17754
+Dest port:		17754
+Sequence:		1
+Acknowledgement:	9451
+Flags:			2048
+Recv window:		0
+Checksum:		11498
+Urgent data:		0
+Options:		0
+
+				TCP SEGMENT:
+Source port:		17754
+Dest port:		17754
+Sequence:		17767
+Acknowledgement:	0
+Flags:			-32768
+Recv window:		0
+Checksum:		-15001
+Urgent data:		0
+Options:		0
+
+				TCP SEGMENT:
+Source port:		17754
+Dest port:		17754
+Sequence:		-1217
+Acknowledgement:	0
+Flags:			16384
+Recv window:		0
+Checksum:		-17601
+Urgent data:		0
+Options:		0
+
+				TCP SEGMENT:
+Source port:		17754
+Dest port:		17754
+Sequence:		0
+Acknowledgement:	-1216
+Flags:			18432
+Recv window:		0
+Checksum:		-19648
+Urgent data:		0
+Options:		0
+
+				TCP SEGMENT:
+Source port:		17754
+Dest port:		17754
+Sequence:		-1216
+Acknowledgement:	1
+Flags:			2048
+Recv window:		0
+Checksum:		-3263
+Urgent data:		0
+Options:		0
+
+				TCP SEGMENT:
+Source port:		17754
+Dest port:		17754
+Sequence:		5819
+Acknowledgement:	0
+Flags:			-32768
+Recv window:		0
+Checksum:		-26949
+Urgent data:		0
+Options:		0
+
+				TCP SEGMENT:
+Source port:		17754
+Dest port:		17754
+Sequence:		17768
+Acknowledgement:	5820
+Flags:			2048
+Recv window:		0
+Checksum:		23508
+Urgent data:		0
+Options:		0
+
+				TCP SEGMENT:
+Source port:		17754
+Dest port:		17754
+Sequence:		9158
+Acknowledgement:	0
+Flags:			-32768
+Recv window:		0
+Checksum:		-23610
+Urgent data:		0
+Options:		0
+
+				TCP SEGMENT:
+Source port:		17754
+Dest port:		17754
+Sequence:		5820
+Acknowledgement:	9159
+Flags:			2048
+Recv window:		0
+Checksum:		15739
+Urgent data:		0
+Options:		0
+

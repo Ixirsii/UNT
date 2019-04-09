@@ -1,0 +1,36 @@
+#!/bin/bash
+
+# Group:    21
+# Author:   Juan Hernandez 
+# Author:   Erika Gutierrez 
+# Author:   Ryan Porterfield
+
+# Print menu
+echo "1) Option 1"
+echo "2) Option 2"
+echo "3) Option 3"
+echo ">>> "
+
+# Read input
+read input
+
+# Respond to user selection
+case $input in
+    "1")
+        echo "You selected option 1";
+        status=0;;
+    "2")
+        echo "You selected option 2";
+        status=0;;
+    "3")
+        echo "You selected option 3";
+        status=0;;
+    *)
+        echo "Invalid selection \"$input\"" >&2;
+        status=1;;
+esac
+
+# Exit
+exit $status
+
+# EOF

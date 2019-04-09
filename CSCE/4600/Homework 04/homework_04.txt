@@ -1,0 +1,131 @@
+1)
+-------------------
+RESOURCE bucket[15]
+mutex bucket_mutex
+mutex consumer_mutex
+int num_consumers = 0
+
+PRODUCER:
+  P(bucket_mutex)
+    for i in 0..15
+      add_resource(bucket)
+  V(bucket_mutex)
+
+CONSUMER:
+  P(consumer_mutex)
+    if num_consumers == 0
+      P(bucket_mutex)
+    num_consumers++
+  V(consumer_mutex)
+  consume_resource(bucket)
+  P(consumer_mutex)
+    num_consumers--
+    if num_consumers == 0
+      V(bucket_mutex)
+  V(consumer_mutex)
+
+  MAIN:
+    CONSUMER consumers[5]
+    PRODUCER producer
+    while true
+      producer.start
+      // Run consumers 3 times untill all resources are consumed
+      for i in 0..3
+        // Start each consumer
+        for j in 0..4
+          consumers[j].start
+
+
+2)
+-------------------
+Shared Variables:
+  freelist, list1, list2, block, fmutex, l1mutex, l2mutex
+
+Process-1
+var b: pointer to type block;
+while (1) {
+  P(fmutex);
+    b := unlink(freelist);
+  V(fmutex);
+
+  produce_information_in_block(b);
+
+  P(l1mutex);
+    link(b, list1);
+  V(l1mutex);
+}
+
+Process-2
+var x, y: pointer to type block;
+while (1) {
+  P(fmutex);
+  P(l1mutex);
+    x := unlink(list1);
+    y := unlink(freelist);
+  V(l1mutex);
+  V(fmutex);
+
+  use_block_x_to_produce_info_in_y(x, y);
+
+  P(fmutex);
+  P(l2mutex);
+    link(x, freelist);
+    link(y, list2);
+  V(l2mutex);
+  V(fmutex);
+}
+
+Process-3
+var c: pointer to type block;
+while (1) {
+  P(l2mutex);
+    c := unlink(list2);
+  V(l2mutex);
+
+  consume_information_in_block(c);
+
+  P(fmutex);
+    link(c, freelist);
+  V(fmutex);
+}
+
+
+3)
+-------------------
+typedef struct {
+  unsigned int count;
+  boolean blocked := false;
+  list_of_processes queue;
+} semaphore;
+
+sem_init(semaphore s, unsigned int count) {
+  s.count = count;
+}
+
+block(semaphore s) {
+  while test_and_set(s.blocked);
+  enqueue(s.queue, calling_process);
+  s.blocked := false;
+  scheduler.invoke();
+}
+
+wakeup(semaphore s) {
+  while test_and_set(s.blocked);
+  process p := dequeue(s.queue);
+  s.blocked := false;
+  enqueue(ready_list, p);
+}
+
+P(semaphore s) {
+  if s.count > 0
+    s.count--;
+  else
+    block(s);
+}
+
+V(semaphore s) {
+  if !empty(s.queue)
+    wakeup(s);
+  else
+    s.count++;
+}

@@ -1,0 +1,48 @@
+Buffered read times:
+====================
+128M:   2999ns
+64M:    2977ns
+32M:    3014ns
+16M:    3171ns
+8M:     3167ns
+4M:     3258ns
+2M:     359ns
+1M:     238ns
+512K:   236ns
+256K:   265ns
+128K:   448ns
+64K:    315ns
+32K:    644ns
+16K:    339ns
+8K:     588ns
+4K:     685ns
+2K:     1309ns
+1K:     1240ns
+
+
+Un-buffered read times:
+=======================
+128M:   14855ns
+64M:    3693ns
+32M:    4208ns
+16M:    3555ns
+8M:     8630ns
+4M:     3803ns
+2M:     3229ns
+1M:     554ns
+512K:   645ns
+256K:   853ns
+128K:   566ns
+64K:    593ns
+32K:    620ns
+16K:    539ns
+8K:     1366ns
+4K:     724ns
+2K:     1876ns
+1K:     4205ns
+
+
+Overall, un-buffered IO takes longer than buffered IO. Both buffered and
+un-buffered start off slow, pick up speed around the 16K range, and start
+getting slow again around 4M. Buffered IO could probably be improved by reading
+and writing more than 1 byte in at a time.

@@ -1,0 +1,16 @@
+#!/usr/bin/bash
+
+# Group:    21
+# Author:   Juan Hernandez 
+# Author:   Erika Gutierrez 
+# Author:   Ryan Porterfield
+
+for filename in $( ls ); do        
+    current_name=$filename
+    new_name=`echo $current_name | sed -e "s/[aeiouAEIOU]//g"`
+	if [ "$current_name" != "$new_name"  ]; then
+        mv "$current_name" "$new_name"                   					
+	fi
+done
+
+# EOF

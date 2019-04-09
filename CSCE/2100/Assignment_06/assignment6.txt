@@ -1,0 +1,9 @@
+Due Wed April 9 at noon. Programming language to be used: C++.
+
+1) Using C++ classes and virtual methods, organize the animals in a small zoo, having as guests lions, parrots, alligators, penguins, elephants, cobras, zebras, hawks, turkeys and rabbits.
+
+Use at least 3 properties some of the animals might share and demonstrate overriding of their getter and setter methods.
+
+Write 10 examples of method calls asking the inhabitants of the zoo to perform tasks to which they would answer back either "Doing it!" or "Sorry, I cannot do it".
+
+

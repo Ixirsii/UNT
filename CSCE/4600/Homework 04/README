@@ -1,0 +1,1 @@
+Part 4 of Homework 4 (the deadlocking program) uses the pthread library. To compile the program please run `g++ homework_04.cpp -lpthread`

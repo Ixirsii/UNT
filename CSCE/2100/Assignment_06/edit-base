@@ -1,0 +1,4 @@
+#!/bin/bash
+
+exec gvim include/animal.h src/animal.cc include/foul.h src/foul.cc \
+        include/mammal.h src/mammal.cc include/reptile.h src/reptile.cc
