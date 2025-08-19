@@ -1,39 +1,6 @@
-/*
- * Copyright (c) 2016, Erika Gutierrez Portillo, Ryan Porterfield
- * All rights reserved.
- *
- * Redistribution and use in source and binary forms, with or without
- * modification, are permitted provided that the following conditions
- * are met:
- *
- *     1. Redistributions of source code must retain the above copyright
- *     notice, this list of conditions and the following disclaimer.
- *
- *     2. Redistributions in binary form must reproduce the above copyright
- *     notice, this list of conditions and the following disclaimer in the
- *     documentation and/or other materials provided with the distribution.
- *
- *     3. Neither the name of the copyright holder nor the names of its
- *     contributors may be used to endorse or promote products derived from
- *     this software without specific prior written permission.
- *
- * THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS
- * IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED
- * TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A
- * PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
- * HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
- * SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED
- * TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
- * PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
- * LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
- * NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
- * SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
- */
-
 #include "scheduler.h"
 #include <ciso646>
 #include <iostream>
-#include <memory>
 #include <vector>
 
 /*!
@@ -113,7 +80,7 @@ void Scheduler::printProcesses() const noexcept {
   std::cout << std::endl;
 }
 
-/*! 
+/*!
  *  \brief    Print the average wait time and penalty of the scheduler
  */
 void Scheduler::printStatistics() const noexcept {
@@ -130,7 +97,7 @@ void Scheduler::printStatistics() const noexcept {
   std::cout << "Total penalty for context switch is: " << penalty << std::endl;
 }
 
-/*! 
+/*!
  *  \brief    Check if there are still unscheduled processes
  *  \return   true if there are still unscheduled processes, otherwise false
  */
@@ -138,7 +105,7 @@ bool Scheduler::running() const noexcept {
   return not processes.empty();
 }
 
-/*! 
+/*!
  *  \brief    Add processes to the ready queue
  *
  *  A process is ready when the system time is greater than or equal to the
@@ -155,7 +122,7 @@ bool Scheduler::running() const noexcept {
  */
 std::vector<Process>& Scheduler::schedule(std::vector<Process>& ready_queue,
     unsigned int system_time) {
-  while (iter->getArrivalTime() >= system_time and 
+  while (iter->getArrivalTime() >= system_time and
       iter not_eq processes.end()) {
     ready_queue.push_back(std::move(*iter));
     iter = processes.erase(iter);
@@ -165,7 +132,7 @@ std::vector<Process>& Scheduler::schedule(std::vector<Process>& ready_queue,
 
 /*!
  *  \brief    Print advanced statistics about the generated processes
- *  
+ *
  *  Print advanced statistics about the generated processes so that the program
  *  can be analyzed.
  */

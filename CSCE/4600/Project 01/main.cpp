@@ -1,4 +1,3 @@
-
 #include <iostream>
 #include <string>
 
@@ -6,14 +5,14 @@
 #include "ProcessGenerator.h"
 
 using namespace std;
-	
-  	
+
+
 	ProcessGenerator *table= new ProcessGenerator();
 	//scheduler *type= new scheduler();
 	string arg2, arg4;
-	string command;	
+	string command;
 
-/* Process generator funcions*/	
+/* Process generator funcions*/
 void process()
 {
 	table->P_Generator();
@@ -34,7 +33,7 @@ void print11()									//print the information
 void FIFO_scheduler()
 {
 	table->FIFO(1);
-}	
+}
 
 void SJF_scheduler()
 {
@@ -47,7 +46,7 @@ void RR_scheduler()
 }
 
 // menu function to call the commands for the program
-void menu()	
+void menu()
 {
 	do
 	{
@@ -59,7 +58,7 @@ void menu()
 		cout << "quit " << endl;
 		cout << "schedule> ";
 		cin >> command;							//enter the command to execute
-		
+
 		if(command== "process"){					//if command is insert
 			process();							//implement insert function
 		}
@@ -81,7 +80,7 @@ void menu()
 		else if (command=="RR"){				//if command is print
 			RR_scheduler();							//implement the print function
 		}
-		
+
 		else if(command!= "quit"){				//if the command is not in the menu
 			cout << "Error!" << endl;			//print error
 		}

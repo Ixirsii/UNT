@@ -1,4 +1,3 @@
-
 #include <iostream>
 #include <cstdlib>
 #define K_PROCESSES 50
@@ -53,7 +52,7 @@ int ProcessGenerator::memsize () {
 	int mean=20000;					// mean required from the total memory size from all processes
 
 	/*execute triangular distribution*/
-	if ((rand() % (upperlimit - lowerlimit)) > (mean - lowerlimit)) 
+	if ((rand() % (upperlimit - lowerlimit)) > (mean - lowerlimit))
 	{
 		b= (rand() % (mean - lowerlimit)) + lowerlimit;
 		addmem=addmem + b;
@@ -84,7 +83,7 @@ void ProcessGenerator::P_Generator()
 	for (int i=0; i<K_PROCESSES; i++)
 	{
         Ptable* generator = new Ptable(process_id, arrival_time, cycle, size_memory);
-	
+
         if (PGen == NULL)
         {
             PGen = generator;
@@ -107,7 +106,7 @@ void ProcessGenerator::printTable()		//print the process generator
 {
 	cout<<"\nProcess\t\tArrival Time\tService Time\tMemory size";
 	cout << endl;
-	
+
 	Ptable* temp= PGen;					//create a pointer
     int index = 0;
 	while (temp != NULL && index < 50)					//while the pointer is not null
@@ -115,12 +114,12 @@ void ProcessGenerator::printTable()		//print the process generator
         ++index;
 		//cout << temp->cycle << endl;
 		cout << temp->process_id <<"\t\t" << temp->arrival_time <<"\t\t"<< temp->cycle <<"\t\t" << temp->size_memory <<endl;		//print the info
-				
+
 			temp= temp->next;				//move the pointer to next
 	}
 	cout <<endl;
 
-	
+
 }
 
 void ProcessGenerator::statistics()
@@ -128,8 +127,8 @@ void ProcessGenerator::statistics()
 	int avcycle=0; 	//to calculate the mean from the number of cycles
 	int addcycle=0;
 	Ptable *currentnode= PGen;
-	
-	
+
+
 	int index=0;
 	while(currentnode!=NULL)
 	{
@@ -149,7 +148,7 @@ void ProcessGenerator::FIFO(int num_p)
 {
     // Generate processes
 	P_Generator();
-	
+
     // Maximum of 4 processors supported
     int min_p = (num_p < 4) ? num_p : 4;
 
@@ -177,7 +176,7 @@ void ProcessGenerator::SJF(int num_p)
 {
 	//cout << "Process Table " << endl;
 	P_Generator();
-	
+
     // Maximum of 4 processors supported
     int min_p = (num_p < 4) ? num_p : 4;
 
@@ -220,13 +219,13 @@ void ProcessGenerator::RR(int num_p)
     // Maximum of 4 processors supported
     //int min_p = (num_p < 4) ? num_p : 4;
 	Ptable *node1 = PGen;
-	
+
     // Initialize arrays
 	for (int i = 0; i < K_PROCESSES; i++) {
 		array2[i]=node1->process_id;
 		array[i] = node1->cycle;
 		array3[i]=node1->arrival_time;
-		
+
 		node1=node1->next;
 	}
 	cout << "Round Robin Schedule" << endl;
@@ -255,10 +254,10 @@ void ProcessGenerator::RR(int num_p)
                 int n= timet-var;
                 array[i]=0;
                 penalty=penalty+10;
-                
+
                 cout << array2[i] <<"\t\t" <<n<<"\t\t"<< timet <<"\t\t"<< temp<< endl;
                 temp+=n+10;
-                per += temp -n -10; 
+                per += temp -n -10;
                 sum_at += array3[i];
                 j++;
             }
@@ -268,10 +267,10 @@ void ProcessGenerator::RR(int num_p)
 	cout << "Total wait time for Round Robin is: " << ((per-sum_at)-(counter*quantum))/K_PROCESSES << endl;
 	cout << "Total Penalty for context switch is: " << (penalty-10) << endl;
 	cout << endl;
-	
+
 	remove();
-	
-}	
+
+}
 
 void ProcessGenerator::sort() {
     if (PGen == NULL)
@@ -286,9 +285,9 @@ void ProcessGenerator::sort() {
 	//cout << node1->get_cycle() << endl;
 	node1=head3;			//pointing to the head
 	//cout << node1->get_cycle() << endl;
-	
+
 	int sum_st= min;		//declare the sum of service time equal to the minimun arrival time
-					
+
 	while (node2->get_arrival_time() != sum_st)
 	{
 			node2=node2->get_next();
@@ -297,24 +296,24 @@ void ProcessGenerator::sort() {
     int temp11= node1->get_process_id();
     int temp12= node1->get_arrival_time();
     int temp13= node1->get_size_memory();
-        
+
     node1->cycle = node2->get_cycle();
     node1->process_id = node2->get_process_id();
     node1->arrival_time = node2->get_arrival_time();
     node1->size_memory = node2->size_memory;
-                
+
     node2->cycle = temp10;
     node2->process_id = temp11;
     node2->arrival_time = temp12;
     node2->size_memory = temp13;
     sum_st+= node1->get_cycle();  //store new value of sum_st
     node2=node1->get_next();
-	
+
 	Ptable *current = PGen;
 	Ptable *head = current;
 	Ptable *insertionPointer = PGen;
 	current = current->get_next();
-	
+
     while (current !=NULL) {
         insertionPointer = head->get_next();
         while (insertionPointer != current) {
@@ -332,11 +331,11 @@ void ProcessGenerator::sort() {
                 insertionPointer->cycle = temp;
                 insertionPointer->process_id = temp1;
                 insertionPointer->arrival_time = temp2;
-                insertionPointer->size_memory = temp3;	
+                insertionPointer->size_memory = temp3;
             } else {
                 insertionPointer = insertionPointer->get_next();
             }
-            
+
         }
         current = current->get_next();
     }

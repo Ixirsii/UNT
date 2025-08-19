@@ -1,4 +1,3 @@
-
 #include <iostream>
 #include <cstdlib>
 
@@ -14,7 +13,7 @@ class ProcessGenerator
 	public:
 	ProcessGenerator();
 	~ProcessGenerator();
-	
+
 	void P_Generator();
 	void printTable();
 	void statistics();
@@ -22,9 +21,9 @@ class ProcessGenerator
 	void SJF(int num_p);
 	void RR (int num_p);
 	void remove();
-	
-	//friend class scheduler;	
-	
+
+	//friend class scheduler;
+
 	private:
     const static int PENALTY = 10;
 	Ptable* PGen;
@@ -32,7 +31,7 @@ class ProcessGenerator
 
 	int cycleT();
     void distribute(int min_p);
-	int memsize ();	
+	int memsize ();
     void sort();
 };
 #endif

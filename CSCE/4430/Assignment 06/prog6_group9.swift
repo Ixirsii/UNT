@@ -1,37 +1,3 @@
-/* ************************************************************************** *
- * ************************************************************************** *
- * Copyright (c) 2016, Ryan Porterfield                                       *
- * All rights reserved.                                                       *
- *                                                                            *
- * Redistribution and use in source and binary forms, with or without         *
- * modification, are permitted provided that the following conditions         *
- * are met:                                                                   *
- *                                                                            *
- *     1. Redistributions of source code must retain the above copyright      *
- *     notice, this list of conditions and the following disclaimer.          *
- *                                                                            *
- *     2. Redistributions in binary form must reproduce the above copyright   *
- *     notice, this list of conditions and the following disclaimer in the    *
- *     documentation and/or other materials provided with the distribution.   *
- *                                                                            *
- *     3. Neither the name of the copyright holder nor the names of its       *
- *     contributors may be used to endorse or promote products derived from   *
- *     this software without specific prior written permission.               *
- *                                                                            *
- * THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS    *
- * IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED      *
- * TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A            *
- * PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT         *
- * HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,     *
- * SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED   *
- * TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR     *
- * PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF     *
- * LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING       *
- * NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS         *
- * SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.               *
- * ************************************************************************** *
- * ************************************************************************** */
-
 /* Final ranks after running the algorithm:
  *
  * A: 0.0300299385459852
@@ -70,7 +36,7 @@ class Site : Equatable {
         self.outgoingLinks = []
         Site.allSites.append(self)
     }
-  
+
     /*! \brief      Set the initial page rank of every site
      */
     static public func initRank() {
@@ -79,7 +45,7 @@ class Site : Equatable {
             site.setRank(rank: initialRank)
         }
     }
-  
+
     /*! \brief      Update the PageRank of every site
      */
     static public func updateRanks() {
@@ -92,7 +58,7 @@ class Site : Equatable {
             site.setRank(rank: newRank)
         }
     }
-  
+
     /*! \brief      Check if 2 sites are equal
      *
      * Uses the name of the site to check if it's the same as another site.
@@ -103,7 +69,7 @@ class Site : Equatable {
     static public func ==(lhs:Site, rhs:Site) -> Bool {
         return lhs.name == rhs.name
     }
-  
+
     /*! \brief      Add an outgoing link to the site
      *
      * \param site  A site which is linked to from this site
@@ -111,7 +77,7 @@ class Site : Equatable {
     public func addOutgoingLink(site:Site) {
         self.outgoingLinks.append(site)
     }
-  
+
     /*! \brief      Add multiple outgoing links to the site
      *
      * \param sites An array of sites which are linked to from this site
@@ -119,7 +85,7 @@ class Site : Equatable {
     public func addOutgoingLinks(sites:[Site]) {
         self.outgoingLinks += sites
     }
-  
+
     /*! \brief      Get the site's name
      *
      * \return      the site's name
@@ -127,7 +93,7 @@ class Site : Equatable {
     public func getName() -> String {
         return name
     }
-  
+
     /*! \brief      Get the site's PageRank
      *
      * \return      the site's PageRank
@@ -135,7 +101,7 @@ class Site : Equatable {
     public func getRank() -> Double {
         return rank
     }
-  
+
     /*! \brief      Get the rank that this site will send to another site
      *
      * \param site  A site in the collection
@@ -154,7 +120,7 @@ class Site : Equatable {
         }
         return send
     }
-  
+
     /*! \brief      Set a new PageRank
      *
      * \param rank  New PageRank for this site
