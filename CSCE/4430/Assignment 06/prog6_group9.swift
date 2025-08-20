@@ -13,24 +13,24 @@
  * K: 0.0159568588876443
  */
 
-class Site : Equatable {
-    /*! Likelihood that a web surfer will jump to a random page*/
-    static let dampingFactor:Double = 0.85
+class Site: Equatable {
+    /*! Likelihood that a web surfer will jump to a random page */
+    static let dampingFactor: Double = 0.85
     /*! List of all sites */
-    static var allSites:[Site] = []
+    static var allSites: [Site] = []
 
     /*! Name of the site */
-    private let name:String
+    private let name: String
     /*! PageRank value */
-    private var rank:Double
+    private var rank: Double
     /*! Links from the site to other sites */
-    private var outgoingLinks:[Site]
+    private var outgoingLinks: [Site]
 
     /*! \brief      Create a new Site
      *
      * \param name  Name of the site
      */
-    init(name:String) {
+    init(name: String) {
         self.name = name
         self.rank = 0
         self.outgoingLinks = []
@@ -40,7 +40,7 @@ class Site : Equatable {
     /*! \brief      Set the initial page rank of every site
      */
     static public func initRank() {
-        let initialRank:Double = 1 / Double(allSites.count)
+        let initialRank: Double = 1 / Double(allSites.count)
         for site in allSites {
             site.setRank(rank: initialRank)
         }
@@ -50,11 +50,12 @@ class Site : Equatable {
      */
     static public func updateRanks() {
         for site in allSites {
-            var recievedRank:Double = 0;
+            var recievedRank: Double = 0
             for s in allSites {
                 recievedRank += s.sendRank(site: site)
             }
-            let newRank:Double = ((1 - dampingFactor) / Double(allSites.count)) + (dampingFactor * recievedRank)
+            let newRank: Double =
+                ((1 - dampingFactor) / Double(allSites.count)) + (dampingFactor * recievedRank)
             site.setRank(rank: newRank)
         }
     }
@@ -66,7 +67,7 @@ class Site : Equatable {
      * \param rhs   Right hand side of the equality check
      * \return      true if the sites are the same, otherwise false
      */
-    static public func ==(lhs:Site, rhs:Site) -> Bool {
+    static public func == (lhs: Site, rhs: Site) -> Bool {
         return lhs.name == rhs.name
     }
 
@@ -74,7 +75,7 @@ class Site : Equatable {
      *
      * \param site  A site which is linked to from this site
      */
-    public func addOutgoingLink(site:Site) {
+    public func addOutgoingLink(site: Site) {
         self.outgoingLinks.append(site)
     }
 
@@ -82,7 +83,7 @@ class Site : Equatable {
      *
      * \param sites An array of sites which are linked to from this site
      */
-    public func addOutgoingLinks(sites:[Site]) {
+    public func addOutgoingLinks(sites: [Site]) {
         self.outgoingLinks += sites
     }
 
@@ -109,15 +110,17 @@ class Site : Equatable {
      *              but does not link to site. If this site does link to site,
      *              returns this site's PageRank / # out-going links.
      */
-    private func sendRank(site:Site) -> Double {
-        var send:Double = 0
+    private func sendRank(site: Site) -> Double {
+        var send: Double = 0.0
+
         if site == self {
-            send =  0
+            send = 0
         } else if outgoingLinks.isEmpty {
             send = rank / Double(Site.allSites.count)
         } else if outgoingLinks.contains(site) {
             send = rank / Double(outgoingLinks.count)
         }
+
         return send
     }
 
@@ -125,7 +128,7 @@ class Site : Equatable {
      *
      * \param rank  New PageRank for this site
      */
-    private func setRank(rank:Double) {
+    private func setRank(rank: Double) {
         self.rank = rank
     }
 }
@@ -142,6 +145,7 @@ let h = Site(name: "H")
 let i = Site(name: "I")
 let j = Site(name: "J")
 let k = Site(name: "K")
+
 // Add links to sites
 b.addOutgoingLink(site: c)
 c.addOutgoingLink(site: b)
@@ -153,12 +157,15 @@ h.addOutgoingLinks(sites: [b, e])
 i.addOutgoingLinks(sites: [b, e])
 j.addOutgoingLink(site: e)
 k.addOutgoingLink(site: e)
+
 // Initialize PageRanks
 Site.initRank()
+
 // Update PageRanks
-for i in 0...29 {
+for _ in 0...29 {
     Site.updateRanks()
 }
+
 // Print final PageRanks
 for site in Site.allSites {
     print("\(site.getName()): \(site.getRank())")
