@@ -1,0 +1,33 @@
+* Implement YSH built-in echo function
+    // in commands.{h,c}
+    + int       echo            (ProgramData data, Command* cmd);
+
+* Implement the ability to execute programs in the background
+    // in commands.{h,c}
+    int         bg              (ProgramData data, Command* cmd);
+    int         fg              (ProgramData data, Command* cmd);
+    // in yshparser.{h,c}
+    + bool      is_background   (Command* cmd);
+
+* Implement YSH built-in alias function
+    // in commands.{h,c}
+    + Global ordered set of aliases
+    + int       alias           (ProgramData data, Command* cmd);
+    + int       add_alias       (Command* cmd); 
+    /*
+     * Prints all aliases if called with no arguments IE. `alias`, or prints
+     * the alias definitions if called with >=1 argument IE. `alias ls` or
+     * `alias ls grep`
+     */
+    + void      print_alias     (Command* cmd);
+    + int       remove_alias    (Command* cmd);
+    // in yshparser.{h,c}
+    + bool      is_alias        (Command* cmd);
+
+* Implement YSH built-in which function
+    // in commands.{h,c}
+    + int       which           (ProgramData data, Command* cmd);
+
+* Implement CPU usage monitor
+
+* Include SuperBash/bash++ parser somehow ?

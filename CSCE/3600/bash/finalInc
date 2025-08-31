@@ -1,7 +1,0 @@
-#!/bin/sh
-
-echo "the number you wish incremented: ";read num
-
-inc=$(expr $num + 1)
-
-echo "$num incremented is $inc" 

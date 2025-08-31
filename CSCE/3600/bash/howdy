@@ -1,7 +1,0 @@
-#!/bin/bash
-
-echo "Enter your age here: " 
-
-read AGE
-
-echo "Wow, you're $AGE years old? You don't look a day over 30"
